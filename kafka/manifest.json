@@ -1,0 +1,53 @@
+{
+ "schema": 1,
+ "generator": "audio3.py@50d1a59",
+ "created": "2026-07-12T18:18:24Z",
+ "book": {
+  "id": "kafka",
+  "lang": "de",
+  "generator": "build3.py@ea7c733",
+  "source_hash": "sha256:3d657ee82737"
+ },
+ "voice": {
+  "file": "de_DE-thorsten-medium.onnx",
+  "sha256": "7e64762d8e51",
+  "name": "thorsten",
+  "quality": "medium",
+  "sample_rate": 22050,
+  "license": "see MODEL_CARD in rhasspy/piper-voices for this voice"
+ },
+ "encode": {
+  "codec": "opus",
+  "bitrate_kbps": 24,
+  "channels": 1
+ },
+ "orth_applied": true,
+ "coverage": {
+  "sentences": 878,
+  "files": 20,
+  "complete": false,
+  "seconds": 137.2
+ },
+ "durations": {
+  "4d68fb95e386": 7.11,
+  "3a5ec6b363ef": 13.41,
+  "df4afc273e08": 5.72,
+  "ddb90a91238f": 2.04,
+  "ea1373aa3c59": 1.04,
+  "3519811d4bbc": 5.57,
+  "e909979345a6": 12.62,
+  "636971bb1dfb": 9.89,
+  "ccdad65c14a1": 8.21,
+  "d7958da00c5d": 12.11,
+  "7db45f5b3290": 5.45,
+  "2be325ab3731": 9.43,
+  "128c72d269b1": 3.72,
+  "6123fc86b10a": 2.08,
+  "4ff7e6533de5": 12.99,
+  "bd507f206c36": 1.82,
+  "0450602c0831": 11.95,
+  "a8661ee8b4c8": 5.93,
+  "0b0a2c8039e4": 2.38,
+  "f692c62106fe": 3.68
+ }
+}
